@@ -1,13 +1,9 @@
-<div align="center">
-  <br>
-  <a href="https://kaeso.app"><img src=".github/assets/kaeso-lockup.svg" alt="Kaeso" width="200"></a>
-  <br>
-  <br>
-  <h3>Kaeso benchmarks</h3>
-  <p>Each release is compared with the previous one on the same type of fresh DigitalOcean droplet.</p>
-  <p>
-    <a href="https://kaeso.app/benchmarks">Benchmarks</a> ·
-    <a href="https://github.com/logicplanes/kaeso">Kaeso</a> ·
-    <a href="https://kaeso.app/changelog">Changelog</a>
-  </p>
-</div>
+# Kaeso benchmarks
+
+Every stable [Kaeso](https://github.com/logicplanes/kaeso) release, benchmarked against the stable release before it on a fresh DigitalOcean droplet. Both releases are built from their tags on the same droplet and run in turn, three times each, and the droplet is destroyed afterwards. [How the benchmark works](https://docs.kaeso.app/development/benchmark#release-benchmark).
+
+Each folder holds `benchmark.json`, with every number, run and machine detail, and `benchmark.md`. Absolute numbers depend on the host a droplet lands on: compare the two releases within one row.
+
+| Version | Against | Requests/s | Overhead p50 | CPU per request | Agent turn overhead p50 | Regressions | Details |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.5.0 | 0.4.8 | 4,587 (−0.3 %) | 85 µs (+3.7 %) | n/a | n/a | 0 | [benchmark.md](0.5.0/benchmark.md) |
