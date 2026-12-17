@@ -1,0 +1,868 @@
+{
+ "schema": 1,
+ "version": "0.7.7",
+ "baseline": "0.7.6",
+ "commits": {
+  "version": "a468c57baeeb72fba80885d9ed7ffe5e3964ef38",
+  "baseline": "9752ee083b5f93ebe47dc3f76d66d2c919ef80cd"
+ },
+ "profile": "release",
+ "complete": true,
+ "threshold": 0.1,
+ "order": [
+  "version",
+  "baseline",
+  "version",
+  "baseline",
+  "version",
+  "baseline"
+ ],
+ "machine": {
+  "size": "c-4",
+  "region": "lon1",
+  "image": "ubuntu-24-04-x64",
+  "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+  "cores": 4,
+  "memory_bytes": 8326934528,
+  "kernel": "6.8.0-149-generic",
+  "os": "Ubuntu 24.04.5 LTS",
+  "docker": "29.1.3"
+ },
+ "runs": [
+  {
+   "side": "version",
+   "round": 1,
+   "exit": 1,
+   "counted": true,
+   "problems": [
+    "failed the check Kaeso logged every stalled stream as client_stalled in slow-clients",
+    "failed the check every other stream completed in slow-clients",
+    "failed the check every non-streamed request succeeded in mixed",
+    "failed the check every disconnect reached the mock provider in mixed",
+    "failed the check every other stream completed in mixed",
+    "failed the check Kaeso logged every stalled stream as client_stalled in mixed"
+   ]
+  },
+  {
+   "side": "baseline",
+   "round": 1,
+   "exit": 1,
+   "counted": true,
+   "problems": [
+    "failed the check Kaeso logged every stalled stream as client_stalled in slow-clients",
+    "failed the check every other stream completed in slow-clients",
+    "failed the check every non-streamed request succeeded in mixed",
+    "failed the check every disconnect reached the mock provider in mixed",
+    "failed the check every other stream completed in mixed",
+    "failed the check Kaeso logged every stalled stream as client_stalled in mixed"
+   ]
+  },
+  {
+   "side": "version",
+   "round": 2,
+   "exit": 1,
+   "counted": true,
+   "problems": [
+    "failed the check Kaeso logged every stalled stream as client_stalled in slow-clients",
+    "failed the check every other stream completed in slow-clients",
+    "failed the check every non-streamed request succeeded in mixed",
+    "failed the check every disconnect reached the mock provider in mixed",
+    "failed the check every other stream completed in mixed",
+    "failed the check Kaeso logged every stalled stream as client_stalled in mixed"
+   ]
+  },
+  {
+   "side": "baseline",
+   "round": 2,
+   "exit": 1,
+   "counted": true,
+   "problems": [
+    "failed the check Kaeso logged every stalled stream as client_stalled in slow-clients",
+    "failed the check every other stream completed in slow-clients",
+    "failed the check every non-streamed request succeeded in mixed",
+    "failed the check every disconnect reached the mock provider in mixed",
+    "failed the check every other stream completed in mixed",
+    "failed the check Kaeso logged every stalled stream as client_stalled in mixed"
+   ]
+  },
+  {
+   "side": "version",
+   "round": 3,
+   "exit": 1,
+   "counted": true,
+   "problems": [
+    "failed the check Kaeso logged every stalled stream as client_stalled in slow-clients",
+    "failed the check every other stream completed in slow-clients",
+    "failed the check every non-streamed request succeeded in mixed",
+    "failed the check every disconnect reached the mock provider in mixed",
+    "failed the check every other stream completed in mixed",
+    "failed the check Kaeso logged every stalled stream as client_stalled in mixed"
+   ]
+  },
+  {
+   "side": "baseline",
+   "round": 3,
+   "exit": 1,
+   "counted": true,
+   "problems": [
+    "failed the check Kaeso logged every stalled stream as client_stalled in slow-clients",
+    "failed the check every other stream completed in slow-clients",
+    "failed the check every non-streamed request succeeded in mixed",
+    "failed the check every disconnect reached the mock provider in mixed",
+    "failed the check every other stream completed in mixed",
+    "failed the check Kaeso logged every stalled stream as client_stalled in mixed"
+   ]
+  }
+ ],
+ "metrics": [
+  {
+   "scenario": "Baseline",
+   "name": "Requests/s",
+   "unit": "rate",
+   "better": "higher",
+   "runs": {
+    "baseline": [
+     3807.502168744192,
+     3714.970969180114,
+     3763.1099872520413
+    ],
+    "version": [
+     3604.243271711203,
+     3536.3294695924465,
+     3710.250318777426
+    ]
+   },
+   "baseline": 3763.1099872520413,
+   "version": 3604.243271711203,
+   "change": -0.042216867452457486,
+   "regression": false
+  },
+  {
+   "scenario": "Baseline",
+   "name": "Overhead p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.155,
+     0.158,
+     0.158
+    ],
+    "version": [
+     0.158,
+     0.153,
+     0.153
+    ]
+   },
+   "baseline": 0.158,
+   "version": 0.153,
+   "change": -0.031645569620253194,
+   "regression": false
+  },
+  {
+   "scenario": "Baseline",
+   "name": "Overhead p99",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     2.089,
+     2.209,
+     1.95
+    ],
+    "version": [
+     2.423,
+     2.53,
+     2.096
+    ]
+   },
+   "baseline": 2.089,
+   "version": 2.423,
+   "change": 0.15988511249401632,
+   "regression": false
+  },
+  {
+   "scenario": "Baseline",
+   "name": "Added latency p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     13.387553999999998,
+     13.944580999999998,
+     13.844141
+    ],
+    "version": [
+     14.516557999999996,
+     14.580569,
+     13.905545999999998
+    ]
+   },
+   "baseline": 13.844141,
+   "version": 14.516557999999996,
+   "change": 0.04857051080308961,
+   "regression": false
+  },
+  {
+   "scenario": "Baseline",
+   "name": "Gateway CPU per request",
+   "unit": "us",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     712.5,
+     717.0000000000001,
+     715.4999999999999
+    ],
+    "version": [
+     735,
+     713.5,
+     713
+    ]
+   },
+   "baseline": 715.4999999999999,
+   "version": 713.5,
+   "change": -0.0027952480782667878,
+   "regression": false
+  },
+  {
+   "scenario": "100 streams",
+   "name": "Overhead p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.207,
+     0.217,
+     0.192
+    ],
+    "version": [
+     0.202,
+     0.176,
+     0.196
+    ]
+   },
+   "baseline": 0.207,
+   "version": 0.196,
+   "change": -0.053140096618357405,
+   "regression": false
+  },
+  {
+   "scenario": "100 streams",
+   "name": "Added time to first byte p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     8.969402999999996,
+     21.373407999999998,
+     12.263677999999999
+    ],
+    "version": [
+     8.690298000000002,
+     12.716158,
+     9.263689
+    ]
+   },
+   "baseline": 12.263677999999999,
+   "version": 9.263689,
+   "change": -0.24462392114339593,
+   "regression": false
+  },
+  {
+   "scenario": "100 streams",
+   "name": "Added time to first byte p99",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     17.466512,
+     44.528284,
+     23.255797
+    ],
+    "version": [
+     22.106935999999994,
+     32.547615,
+     24.290194000000007
+    ]
+   },
+   "baseline": 23.255797,
+   "version": 24.290194000000007,
+   "change": 0.04447910342526663,
+   "regression": false
+  },
+  {
+   "scenario": "100 streams",
+   "name": "Memory per open stream",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     105758.72,
+     136355.84,
+     108994.56
+    ],
+    "version": [
+     119767.04,
+     113991.68,
+     117022.72
+    ]
+   },
+   "baseline": 108994.56,
+   "version": 117022.72,
+   "change": 0.07365652010522364,
+   "regression": false
+  },
+  {
+   "scenario": "100 streams",
+   "name": "Peak memory",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     119566336,
+     121929728,
+     131248128
+    ],
+    "version": [
+     133021696,
+     127852544,
+     123088896
+    ]
+   },
+   "baseline": 121929728,
+   "version": 127852544,
+   "change": 0.048575651706530505,
+   "regression": false
+  },
+  {
+   "scenario": "1,000 streams",
+   "name": "Overhead p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.182,
+     0.18,
+     0.19
+    ],
+    "version": [
+     0.184,
+     0.178,
+     0.178
+    ]
+   },
+   "baseline": 0.182,
+   "version": 0.178,
+   "change": -0.021978021978021997,
+   "regression": false
+  },
+  {
+   "scenario": "1,000 streams",
+   "name": "Added time to first byte p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     10.797133000000002,
+     21.653011,
+     15.968694
+    ],
+    "version": [
+     11.309812999999998,
+     16.127277000000007,
+     19.616611999999996
+    ]
+   },
+   "baseline": 15.968694,
+   "version": 16.127277000000007,
+   "change": 0.009930868485550994,
+   "regression": false
+  },
+  {
+   "scenario": "1,000 streams",
+   "name": "Added time to first byte p99",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     41.047740000000005,
+     39.100971,
+     54.800411999999994
+    ],
+    "version": [
+     34.843599,
+     39.82734799999999,
+     41.931936
+    ]
+   },
+   "baseline": 41.047740000000005,
+   "version": 39.82734799999999,
+   "change": -0.02973104000366429,
+   "regression": false
+  },
+  {
+   "scenario": "1,000 streams",
+   "name": "Memory per open stream",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     57028.608,
+     84930.56,
+     82874.368
+    ],
+    "version": [
+     80093.184,
+     82964.48,
+     87994.368
+    ]
+   },
+   "baseline": 82874.368,
+   "version": 82964.48,
+   "change": 0.0010873325754954019,
+   "regression": false
+  },
+  {
+   "scenario": "1,000 streams",
+   "name": "Peak memory",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     207630336,
+     208625664,
+     212180992
+    ],
+    "version": [
+     215793664,
+     207544320,
+     204984320
+    ]
+   },
+   "baseline": 208625664,
+   "version": 207544320,
+   "change": -0.005183178230651431,
+   "regression": false
+  },
+  {
+   "scenario": "5,000 streams",
+   "name": "Overhead p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.196,
+     0.196,
+     0.198
+    ],
+    "version": [
+     0.198,
+     0.19,
+     0.189
+    ]
+   },
+   "baseline": 0.196,
+   "version": 0.19,
+   "change": -0.03061224489795921,
+   "regression": false
+  },
+  {
+   "scenario": "5,000 streams",
+   "name": "Added time to first byte p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     33.942257,
+     33.090446,
+     34.948167
+    ],
+    "version": [
+     41.193296000000004,
+     31.771947999999995,
+     41.494516000000004
+    ]
+   },
+   "baseline": 33.942257,
+   "version": 41.193296000000004,
+   "change": 0.21362866352700136,
+   "regression": false
+  },
+  {
+   "scenario": "5,000 streams",
+   "name": "Added time to first byte p99",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     326.61435500000005,
+     301.13518999999997,
+     300.77857
+    ],
+    "version": [
+     278.9990039999999,
+     297.524657,
+     338.16968499999996
+    ]
+   },
+   "baseline": 301.13518999999997,
+   "version": 297.524657,
+   "change": -0.011989741218885696,
+   "regression": false
+  },
+  {
+   "scenario": "5,000 streams",
+   "name": "Memory per open stream",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     87609.344,
+     86197.0432,
+     87077.6832
+    ],
+    "version": [
+     81242.5216,
+     87447.1424,
+     86790.144
+    ]
+   },
+   "baseline": 87077.6832,
+   "version": 86790.144,
+   "change": -0.0033020997967938503,
+   "regression": false
+  },
+  {
+   "scenario": "5,000 streams",
+   "name": "Peak memory",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     592936960,
+     602546176,
+     590430208
+    ],
+    "version": [
+     597082112,
+     586498048,
+     594591744
+    ]
+   },
+   "baseline": 592936960,
+   "version": 594591744,
+   "change": 0.002790826195081514,
+   "regression": false
+  },
+  {
+   "scenario": "Cancellation",
+   "name": "Disconnect to upstream closed p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.548525,
+     0.5693389999999999,
+     0.553199
+    ],
+    "version": [
+     0.5887060000000001,
+     0.56857,
+     0.517595
+    ]
+   },
+   "baseline": 0.553199,
+   "version": 0.56857,
+   "change": 0.02778566121775351,
+   "regression": false
+  },
+  {
+   "scenario": "Cancellation",
+   "name": "Disconnect to upstream closed p99",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     1.824085,
+     1.9202430000000001,
+     1.869435
+    ],
+    "version": [
+     2.2257309999999997,
+     3.094414,
+     1.626731
+    ]
+   },
+   "baseline": 1.869435,
+   "version": 2.2257309999999997,
+   "change": 0.1905902050619571,
+   "regression": false
+  },
+  {
+   "scenario": "Slow clients",
+   "name": "Growth per stream",
+   "unit": "bytes",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     127016.96,
+     137879.552,
+     133836.8
+    ],
+    "version": [
+     126590.976,
+     115134.464,
+     127868.928
+    ]
+   },
+   "baseline": 133836.8,
+   "version": 126590.976,
+   "change": -0.05413925019127769,
+   "regression": false
+  },
+  {
+   "scenario": "Slow clients",
+   "name": "Overhead p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.187,
+     0.185,
+     0.185
+    ],
+    "version": [
+     0.176,
+     0.171,
+     0.183
+    ]
+   },
+   "baseline": 0.185,
+   "version": 0.176,
+   "change": -0.04864864864864869,
+   "regression": false
+  },
+  {
+   "scenario": "Mixed",
+   "name": "Requests/s",
+   "unit": "rate",
+   "better": "higher",
+   "runs": {
+    "baseline": [
+     651.527337371413,
+     47.766764324562686,
+     335.251912052112
+    ],
+    "version": [
+     1106.536485323262,
+     637.1412035170473,
+     493.7863921159905
+    ]
+   },
+   "baseline": 335.251912052112,
+   "version": 637.1412035170473,
+   "change": 0.9004849207780483,
+   "regression": false
+  },
+  {
+   "scenario": "Mixed",
+   "name": "Overhead p99",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     1.903,
+     3.397,
+     2.353
+    ],
+    "version": [
+     2.209,
+     1.848,
+     2.094
+    ]
+   },
+   "baseline": 2.353,
+   "version": 2.094,
+   "change": -0.1100722481937953,
+   "regression": false
+  },
+  {
+   "scenario": "MCP portal",
+   "name": "Calls/s",
+   "unit": "rate",
+   "better": "higher",
+   "runs": {
+    "baseline": [
+     6301.28040101454,
+     6443.212682352173,
+     6375.852978586363
+    ],
+    "version": [
+     6315.769595866151,
+     6320.699556523601,
+     6354.347939713333
+    ]
+   },
+   "baseline": 6375.852978586363,
+   "version": 6320.699556523601,
+   "change": -0.008650359763312843,
+   "regression": false
+  },
+  {
+   "scenario": "MCP portal",
+   "name": "Overhead p50",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.065,
+     0.064,
+     0.064
+    ],
+    "version": [
+     0.064,
+     0.064,
+     0.065
+    ]
+   },
+   "baseline": 0.064,
+   "version": 0.064,
+   "change": 0,
+   "regression": false
+  },
+  {
+   "scenario": "MCP portal",
+   "name": "Gateway CPU per call",
+   "unit": "us",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     331.5565708484041,
+     326.2437753059989,
+     325.13442756588125
+    ],
+    "version": [
+     329.3972394580221,
+     330.25955743953944,
+     331.6603470790919
+    ]
+   },
+   "baseline": 326.2437753059989,
+   "version": 330.25955743953944,
+   "change": 0.012309145606759716,
+   "regression": false
+  },
+  {
+   "scenario": "Agent session",
+   "name": "Overhead p50, back to back",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     0.984,
+     1.031,
+     0.977
+    ],
+    "version": [
+     1.053,
+     0.967,
+     0.97
+    ]
+   },
+   "baseline": 0.984,
+   "version": 0.97,
+   "change": -0.014227642276422777,
+   "regression": false
+  },
+  {
+   "scenario": "Agent session",
+   "name": "Overhead p50, paced",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     1.115,
+     1.11,
+     1.104
+    ],
+    "version": [
+     1.135,
+     1.101,
+     1.105
+    ]
+   },
+   "baseline": 1.11,
+   "version": 1.105,
+   "change": -0.0045045045045046085,
+   "regression": false
+  },
+  {
+   "scenario": "Agent session",
+   "name": "Overhead p50, after a pause",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     2.889,
+     4.152,
+     3.691
+    ],
+    "version": [
+     6.539,
+     3.281,
+     2.674
+    ]
+   },
+   "baseline": 3.691,
+   "version": 3.281,
+   "change": -0.11108100785694926,
+   "regression": false
+  },
+  {
+   "scenario": "Agent session",
+   "name": "Overhead p50, late turn",
+   "unit": "ms",
+   "better": "lower",
+   "runs": {
+    "baseline": [
+     38.555,
+     38.474,
+     40.349
+    ],
+    "version": [
+     39.734,
+     39.678,
+     41.17
+    ]
+   },
+   "baseline": 38.555,
+   "version": 39.734,
+   "change": 0.030579691350019506,
+   "regression": false
+  },
+  {
+   "scenario": "Built-in rules",
+   "name": "Scanned",
+   "unit": "mbps",
+   "better": "higher",
+   "runs": {
+    "baseline": [
+     57.658657282162835,
+     50.90210297584511,
+     50.74693026981981
+    ],
+    "version": [
+     51.580273711044825,
+     50.47307195838299,
+     45.28985763642763
+    ]
+   },
+   "baseline": 50.90210297584511,
+   "version": 50.47307195838299,
+   "change": -0.008428551913969316,
+   "regression": false
+  }
+ ],
+ "regressions": []
+}
