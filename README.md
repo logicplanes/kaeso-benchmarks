@@ -12,5 +12,6 @@ Each folder holds `benchmark.json`, with every number, run and machine detail, a
 | 0.5.2 | 0.5.1 | 4,325 (−0.1 %) | 88 µs (+1.1 %) | n/a | n/a | 0 | [benchmark.md](0.5.2/benchmark.md) |
 | 0.5.0 | 0.4.8 | 4,587 (−0.3 %) | 85 µs (+3.7 %) | n/a | n/a | 0 | [benchmark.md](0.5.0/benchmark.md) |
 | 0.4.8 | 0.4.7 | 4,521 (−0.5 %) | 82 µs (±0.0 %) | n/a | n/a | 0 | [benchmark.md](0.4.8/benchmark.md) |
+| 0.4.7 | 0.4.6 | 4,606 (+0.2 %) | 82 µs (+0.6 %) | n/a | n/a | 2 | [benchmark.md](0.4.7/benchmark.md) |
 | 0.4.6 | 0.4.5 | 3,713 (−0.6 %) | 93 µs (−5.1 %) | n/a | n/a | 1 | [benchmark.md](0.4.6/benchmark.md) |
 | 0.4.5 | 0.4.4 | 3,693 (+3.7 %) | 96 µs (−2.5 %) | n/a | n/a | 2 | [benchmark.md](0.4.5/benchmark.md) |
