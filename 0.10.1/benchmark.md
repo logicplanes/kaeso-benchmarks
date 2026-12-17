@@ -5,54 +5,54 @@ Both releases ran on one droplet in one run, 3 times each in turn, each run on f
 | | |
 | --- | --- |
 | Builds | 0.10.1 at `d72b1a1b0fc5`, 0.10.0 at `8072cb7159ad`, release profile |
-| Droplet | c-4 in lon1, ubuntu-24-04-x64 |
-| Machine | Intel(R) Xeon(R) Platinum 8358 CPU @ 2.60GHz, 4 cores, 7.8 GiB memory |
-| System | Ubuntu 24.04.5 LTS, kernel 6.8.0-149-generic, Docker 29.1.3 |
+| Droplet | c-4 in nyc1, ubuntu-24-04-x64 |
+| Machine | Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz, 4 cores, 7.8 GiB memory |
+| System | Ubuntu 24.04.5 LTS, kernel 6.8.0-155-generic, Docker 29.1.3 |
 
 | Scenario | Number | 0.10.0 | 0.10.1 | Change | |
 | --- | --- | --- | --- | --- | --- |
-| Baseline | Requests/s | 4,866 | 4,727 | −2.8 % |  |
-| Baseline | Overhead p50 | 115 µs | 120 µs | +4.3 % |  |
-| Baseline | Overhead p99 | 1.67 ms | 1.79 ms | +7.6 % |  |
-| Baseline | Added latency p50 | 10.8 ms | 11.2 ms | +3.6 % |  |
-| Baseline | Gateway CPU per request | 543 µs | 558 µs | +2.9 % |  |
-| 100 streams | Overhead p50 | 140 µs | 135 µs | −3.6 % |  |
-| 100 streams | Added time to first byte p50 | 9.09 ms | 8.90 ms | −2.2 % |  |
-| 100 streams | Added time to first byte p99 | 15.0 ms | 20.5 ms | +36.2 % |  |
-| 100 streams | Memory per open stream | 101.9 KiB | 102.3 KiB | +0.4 % |  |
-| 100 streams | Peak memory | 117.7 MiB | 115.7 MiB | −1.7 % |  |
-| 1,000 streams | Overhead p50 | 135 µs | 140 µs | +3.7 % |  |
-| 1,000 streams | Added time to first byte p50 | 12.7 ms | 11.3 ms | −11.1 % |  |
-| 1,000 streams | Added time to first byte p99 | 33.3 ms | 33.3 ms | +0.0 % |  |
-| 1,000 streams | Memory per open stream | 80.0 KiB | 80.9 KiB | +1.0 % |  |
-| 1,000 streams | Peak memory | 191.4 MiB | 193.7 MiB | +1.2 % |  |
-| 5,000 streams | Overhead p50 | 139 µs | 143 µs | +2.9 % |  |
-| 5,000 streams | Added time to first byte p50 | 25.0 ms | 23.7 ms | −5.1 % |  |
-| 5,000 streams | Added time to first byte p99 | 153 ms | 177 ms | +15.6 % |  |
-| 5,000 streams | Memory per open stream | 83.4 KiB | 83.4 KiB | −0.0 % |  |
-| 5,000 streams | Peak memory | 540.1 MiB | 543.2 MiB | +0.6 % |  |
-| Cancellation | Disconnect to upstream closed p50 | 457 µs | 507 µs | +11.0 % |  |
-| Cancellation | Disconnect to upstream closed p99 | 1.35 ms | 1.96 ms | +45.7 % |  |
-| Slow clients | Growth per stream | 135.1 KiB | 129.3 KiB | −4.3 % |  |
-| Slow clients | Overhead p50 | 137 µs | 141 µs | +2.9 % |  |
-| Mixed | Requests/s | 90.4 | 666 | +637.2 % |  |
-| Mixed | Overhead p99 | 3.17 ms | 1.30 ms | −59.1 % |  |
-| MCP portal | Calls/s | 8,166 | 8,025 | −1.7 % |  |
-| MCP portal | Overhead p50 | 56 µs | 57 µs | +1.8 % |  |
-| MCP portal | Gateway CPU per call | 261 µs | 267 µs | +2.1 % |  |
-| Agent session | Overhead p50, back to back | 894 µs | 934 µs | +4.5 % |  |
-| Agent session | Overhead p50, paced | 1.02 ms | 1.04 ms | +1.9 % |  |
-| Agent session | Overhead p50, after a pause | 2.93 ms | 5.93 ms | +102.6 % | regression |
-| Agent session | Overhead p50, late turn | 31.3 ms | 31.9 ms | +1.8 % |  |
-| Built-in rules | Scanned | 63.1 MiB/s | 66.2 MiB/s | +4.9 % |  |
+| Baseline | Requests/s | 3,718 | 3,751 | +0.9 % |  |
+| Baseline | Overhead p50 | 141 µs | 140 µs | −0.7 % |  |
+| Baseline | Overhead p99 | 2.28 ms | 2.25 ms | −1.4 % |  |
+| Baseline | Added latency p50 | 13.7 ms | 13.9 ms | +1.8 % |  |
+| Baseline | Gateway CPU per request | 704 µs | 704 µs | −0.1 % |  |
+| 100 streams | Overhead p50 | 172 µs | 179 µs | +4.1 % |  |
+| 100 streams | Added time to first byte p50 | 8.65 ms | 10.7 ms | +24.1 % |  |
+| 100 streams | Added time to first byte p99 | 22.9 ms | 23.6 ms | +2.9 % |  |
+| 100 streams | Memory per open stream | 104.6 KiB | 113.4 KiB | +8.5 % |  |
+| 100 streams | Peak memory | 115.7 MiB | 118.0 MiB | +2.0 % |  |
+| 1,000 streams | Overhead p50 | 171 µs | 167 µs | −2.3 % |  |
+| 1,000 streams | Added time to first byte p50 | 17.2 ms | 14.4 ms | −16.6 % |  |
+| 1,000 streams | Added time to first byte p99 | 47.2 ms | 44.8 ms | −5.0 % |  |
+| 1,000 streams | Memory per open stream | 80.1 KiB | 80.5 KiB | +0.4 % |  |
+| 1,000 streams | Peak memory | 194.6 MiB | 193.9 MiB | −0.3 % |  |
+| 5,000 streams | Overhead p50 | 179 µs | 178 µs | −0.6 % |  |
+| 5,000 streams | Added time to first byte p50 | 40.6 ms | 40.4 ms | −0.3 % |  |
+| 5,000 streams | Added time to first byte p99 | 311 ms | 313 ms | +0.5 % |  |
+| 5,000 streams | Memory per open stream | 82.7 KiB | 80.7 KiB | −2.4 % |  |
+| 5,000 streams | Peak memory | 552.8 MiB | 546.2 MiB | −1.2 % |  |
+| Cancellation | Disconnect to upstream closed p50 | 606 µs | 664 µs | +9.4 % |  |
+| Cancellation | Disconnect to upstream closed p99 | 2.81 ms | 2.76 ms | −1.9 % |  |
+| Slow clients | Growth per stream | 129.9 KiB | 127.8 KiB | −1.6 % |  |
+| Slow clients | Overhead p50 | 172 µs | 172 µs | ±0.0 % |  |
+| Mixed | Requests/s | 945 | 694 | −26.5 % |  |
+| Mixed | Overhead p99 | 1.88 ms | 2.01 ms | +6.8 % |  |
+| MCP portal | Calls/s | 5,999 | 6,045 | +0.8 % |  |
+| MCP portal | Overhead p50 | 70 µs | 68 µs | −2.9 % |  |
+| MCP portal | Gateway CPU per call | 347 µs | 340 µs | −2.1 % |  |
+| Agent session | Overhead p50, back to back | 1.26 ms | 1.27 ms | +0.9 % |  |
+| Agent session | Overhead p50, paced | 1.22 ms | 1.20 ms | −1.6 % |  |
+| Agent session | Overhead p50, after a pause | 3.43 ms | 4.49 ms | +30.8 % |  |
+| Agent session | Overhead p50, late turn | 41.2 ms | 41.1 ms | −0.4 % |  |
+| Built-in rules | Scanned | 54.0 MiB/s | 46.8 MiB/s | −13.4 % |  |
 
-**1 regressions past 10 %:** Agent session: Overhead p50, after a pause.
+No regression past 10 %.
 
 Runs with problems:
 
 - 0.10.1, round 1: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
 - 0.10.0, round 1: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
-- 0.10.1, round 2: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
 - 0.10.0, round 2: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
+- 0.10.1, round 2: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
 - 0.10.1, round 3: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
 - 0.10.0, round 3: failed the check Kaeso logged every stalled stream as client_stalled in slow-clients; failed the check every other stream completed in slow-clients; failed the check every non-streamed request succeeded in mixed; failed the check every disconnect reached the mock provider in mixed; failed the check every other stream completed in mixed; failed the check Kaeso logged every stalled stream as client_stalled in mixed
