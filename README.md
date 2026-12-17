@@ -6,7 +6,7 @@ Each folder holds `benchmark.json`, with every number, run and machine detail, a
 
 | Version | Against | Requests/s | Overhead p50 | CPU per request | Agent turn overhead p50 | Regressions | Details |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0.10.2 | 0.10.1 | 4,585 (−4.8 %) | 119 µs (+2.6 %) | 574 µs (+5.0 %) | 910 µs (+0.8 %) | 1 | [benchmark.md](0.10.2/benchmark.md) |
+| 0.10.2 | 0.10.1 | 4,531 (+0.2 %) | 121 µs (+0.8 %) | 578 µs (+1.0 %) | 896 µs (−1.1 %) | 0 | [benchmark.md](0.10.2/benchmark.md) |
 | 0.10.1 | 0.10.0 | 3,751 (+0.9 %) | 140 µs (−0.7 %) | 704 µs (−0.1 %) | 1.27 ms (+0.9 %) | 0 | [benchmark.md](0.10.1/benchmark.md) |
 | 0.10.0 | 0.9.0 | 3,715 (−0.5 %) | 144 µs (+2.1 %) | 716 µs (+1.1 %) | 1.12 ms (+2.1 %) | 1 | [benchmark.md](0.10.0/benchmark.md) |
 | 0.9.0 | 0.8.1 | 4,780 (−3.3 %) | 114 µs (+0.9 %) | 542 µs (−0.4 %) | 925 µs (+5.5 %) | 2 | [benchmark.md](0.9.0/benchmark.md) |
