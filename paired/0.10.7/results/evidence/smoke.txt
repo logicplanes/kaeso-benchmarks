@@ -1,0 +1,7 @@
+[15:49:29] kaeso-0.8.0: p50 23.25 ms, errors 0
+[15:49:39] kaeso-0.10.6: p50 23.25 ms, errors 0
+[15:49:48] kaeso-0.10.7: p50 22.91 ms, errors 0
+[15:49:58] kaeso-logs-0.8.0: p50 22.91 ms, errors 0
+[15:50:13] kaeso-logs-0.10.6: p50 23.19 ms, errors 0
+[15:50:23] kaeso-logs-0.10.7: p50 22.43 ms, errors 0
+SMOKE_OK
