@@ -4,7 +4,7 @@
 
 The three published gateway images, each with request logs off and on, ran on one machine on 24 December 2026. Every measurement had a fresh gateway and fresh databases, right after a direct run of the same shape, and every round went through the six configurations in a new shuffled order. No request failed. The load is BerriAI's [ai-gateway-bench](https://github.com/BerriAI/ai-gateway-bench), as in the runs on [kaeso.app](https://kaeso.app/benchmarks).
 
-In one round, 0.11.1 with request logs on ended right after its start and was started again before it was measured: "cannot listen on 0.0.0.0:9100: Address already in use". One of the test's own connections held the gateway's metrics port, which `setup.sh` hadn't reserved. That can't happen in a normal install, whose gateway has a network of its own.
+In one round, 0.11.1 with request logs on ended right after its start and was started again before it was measured: "cannot listen on 0.0.0.0:9100: Address already in use" ([its log](results/evidence/start-failed-1-gw.log)). One of the test's own connections held the gateway's metrics port, which `setup.sh` hadn't reserved. That can't happen in a normal install, whose gateway has a network of its own.
 
 ## 0.11.1 against 0.10.7
 
@@ -81,7 +81,7 @@ Eight rounds give wide intervals. The third condition is about the mean, as plan
 - `setup.sh`, `siblings.py`, `record-host.sh`, `run.py`, `paired.py`, `drive.sh`, `cfg/`: the scripts, from a fresh machine to the results.
 - `analyse.py`: every comparison from the raw results. A difference "holds" when its 99% t interval leaves out zero.
 - `results/results.md`, `results.csv`, `results.json`: all comparisons.
-- `results/raw/`: every measurement, the machine and the images by digest. `results/evidence/`: what the scripts printed.
+- `results/raw/`: every measurement, the machine and the images by digest. `results/evidence/`: what the scripts printed, and the log of the start that failed.
 - `sha256sums.txt`: the checksum of every file here.
 
 Four scripts differ from the ones that ran, and no number changes: `setup.sh` also reserves port 9100, `drive.sh` and `record-host.sh` take the machine's size from `SIZE` instead of naming this one, and `analyse.py` writes beside every table that the numbers compare only with each other.
