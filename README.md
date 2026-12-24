@@ -6,7 +6,10 @@ Each folder holds `benchmark.json`, with every number, run and machine detail, a
 
 From 0.10.7 on, both releases are measured as their published gateway images, driven by one kaeso-bench built from the new release's tag. Earlier runs built both releases from their tags. The built-in rules' number is now measured through the gateway, so it can't be compared with earlier runs.
 
-**[0.10.7 against 0.10.6 and 0.8.0 over 20 paired rounds](paired/0.10.7/README.md)** is a test of its own, with other load on another machine: compare its numbers with none in this table.
+Tests of their own over 20 paired rounds, with other load on other machines. Compare their numbers with none in this table, nor with each other's:
+
+- [0.11.1 against 0.10.7 and 0.8.0](paired/0.11.1/README.md)
+- [0.10.7 against 0.10.6 and 0.8.0](paired/0.10.7/README.md)
 
 | Version | Against | Requests/s | Overhead p50 | CPU per request | Agent turn overhead p50 | Regressions | Details |
 | --- | --- | --- | --- | --- | --- | --- | --- |
