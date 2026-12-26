@@ -50,4 +50,4 @@ The published gateway images of both releases ran on one droplet in one run, 3 t
 
 **1 regressions past 10 %:** 5,000 streams: Added time to first byte p50.
 
-The number flagged above was measured again with every release from 0.11.2 to 0.11.7 on one droplet, [ten rounds](ten-rounds/README.md) in shuffled order. From 0.11.4 to 0.11.5 the first byte went from 12.3 to 15.2 ms there, with a 95 % interval from −6 % to +54 %. So a slower 0.11.5 isn't confirmed, and a small step isn't ruled out. By 0.11.7 it is 11.9 ms, against 13.4 ms in 0.11.2.
+The number flagged above was measured again with every release from 0.11.2 to 0.11.7 on one droplet, [ten rounds](ten-rounds/README.md) in shuffled order. From 0.11.4 to 0.11.5 the first byte went from 12.3 to 15.2 ms there, with a 95 % interval from −6 % to +54 %. So a slower 0.11.5 isn't confirmed, and a step isn't ruled out. By 0.11.7 it is 11.9 ms, against 13.4 ms in 0.11.2.
