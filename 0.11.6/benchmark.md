@@ -49,3 +49,5 @@ The published gateway images of both releases ran on one droplet in one run, 3 t
 | Built-in rules | Scanned | 46.6 MiB/s | 47.9 MiB/s | +2.9 % |  |
 
 **2 regressions past 10 %:** Baseline: Overhead p99; 5,000 streams: Added time to first byte p50.
+
+The two numbers flagged above were apart in all three rounds. The same pair is being measured a second time on another droplet, to tell whether they belong to 0.11.6.
