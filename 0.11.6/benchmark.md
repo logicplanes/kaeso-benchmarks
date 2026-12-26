@@ -50,4 +50,4 @@ The published gateway images of both releases ran on one droplet in one run, 3 t
 
 **2 regressions past 10 %:** Baseline: Overhead p99; 5,000 streams: Added time to first byte p50.
 
-The two numbers flagged above were apart in all three rounds. The same pair is being measured a second time on another droplet, to tell whether they belong to 0.11.6.
+The two numbers flagged above were apart in all three rounds, but a [second pair](second/benchmark.md) on another droplet shows neither: the overhead's p99 is 1.67 ms in both releases, and the first byte at 5,000 streams 16.0 ms in both. [Ten rounds](../0.11.5/ten-rounds/README.md) of 0.11.2 to 0.11.7 on one droplet show neither as well. So neither is taken for a change in 0.11.6.
