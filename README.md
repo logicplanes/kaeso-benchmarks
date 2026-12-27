@@ -15,6 +15,7 @@ Tests of their own over 20 paired rounds, with other load on other machines. Com
 
 | Version | Against | Requests/s | Overhead p50 | CPU per request | Agent turn overhead p50 | Regressions | Details |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.11.9 | 0.11.8 | 5,484 (+4.4 %) | 76 µs (±0.0 %) | 436 µs (−2.9 %) | 799 µs (+2.8 %) | 0 | [benchmark.md](0.11.9/benchmark.md) |
 | 0.11.8 | 0.11.7 | 5,686 (−2.1 %) | 71 µs (±0.0 %) | 415 µs (+1.5 %) | 725 µs (+1.8 %) | 1 | [benchmark.md](0.11.8/benchmark.md) |
 | 0.11.7 | 0.11.6 | 5,370 (−3.3 %) | 72 µs (±0.0 %) | 428 µs (+1.5 %) | 756 µs (−2.8 %) | 0 | [benchmark.md](0.11.7/benchmark.md) |
 | 0.11.6 | 0.11.5 | 4,844 (−0.7 %) | 81 µs (+1.3 %) | 486 µs (+0.3 %) | 861 µs (−1.0 %) | 2 | [benchmark.md](0.11.6/benchmark.md) |
