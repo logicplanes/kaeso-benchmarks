@@ -8,6 +8,8 @@ From 0.10.7 on, both releases are measured as their published gateway images, dr
 
 After 0.11.8, new streams are timed while all the others are open instead of while they all open at once, and a regression must also be larger than either release's runs differ among themselves. Compare the streams' time to first byte with no earlier run.
 
+From 0.12.1 on, the streams also run at 2,500, and each report shows how busy the machine was and how much CPU time each stream took. Where the machine was at least 95 % busy with both releases, the time to first byte is shown but not judged: it then says how long work waits for a processor. The regression named for 0.12.0 led to this, because 22 further rounds didn't confirm it. A release that fills the machine alone is still judged, and earlier results stay as they are.
+
 Tests of their own over 20 paired rounds, with other load on other machines. Compare their numbers with none in this table, nor with each other's:
 
 - [0.11.1 against 0.10.7 and 0.8.0](paired/0.11.1/README.md)

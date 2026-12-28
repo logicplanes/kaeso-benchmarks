@@ -46,3 +46,5 @@ The published gateway images of both releases ran on one droplet in one run, 3 t
 | Built-in rules | Scanned | 47.2 MiB/s (46.9 MiB/s to 47.9 MiB/s) | 49.2 MiB/s (47.0 MiB/s to 49.8 MiB/s) | +4.3 % |  |
 
 **1 regressions past 10 %:** 5,000 streams: Added time to first byte p50, all open.
+
+This regression isn't confirmed. The same two images ran against each other for 22 more rounds at 5,000 streams, on a second machine in another region with the same processor model: the median was 26.8 ms with 0.11.9 and 25.5 ms with 0.12.0, and the difference within a round averaged −0.5 ms, with a 95 % interval from −4.8 to +3.9 ms. The first ten of these rounds leaned towards a slower 0.12.0 (+3.7 ms), the twelve added after them towards a faster one (−3.9 ms). Fifteen rounds at 2,500 streams (0.94 and 0.96 ms) and ten at 5,000 on a third machine, where the gateway had processors of its own (1.30 and 1.28 ms), showed no difference either. At 5,000 streams the second machine was 99 % busy: the number then mostly says how long work waits for a processor, and it varied almost threefold between runs of the same release.
