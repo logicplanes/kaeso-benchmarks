@@ -10,6 +10,8 @@ After 0.11.8, new streams are timed while all the others are open instead of whi
 
 From 0.12.1 on, the streams also run at 2,500, and each report shows how busy the machine was and how much CPU time each stream took. Where the machine was at least 95 % busy with both releases, the time to first byte is shown but not judged: it then says how long work waits for a processor. The regression named for 0.12.0 led to this, because 22 further rounds didn't confirm it. A release that fills the machine alone is still judged, and earlier results stay as they are.
 
+From 0.6.0 to 0.10.2, Kaeso let apps that stopped reading a stream hold the memory its other answers needed, so beside slow clients and under mixed load requests waited or failed, and one release's mixed requests per second jumped between about 50 and 1,300 from run to run: the regressions 0.9.0 shows there are this fault, which 0.8.1 had too, and not a step between the two; 0.10.3 fixed it ([#2007](https://github.com/logicplanes/kaeso/pull/2007)).
+
 Tests of their own over 20 paired rounds, with other load on other machines. Compare their numbers with none in this table, nor with each other's:
 
 - [0.11.1 against 0.10.7 and 0.8.0](paired/0.11.1/README.md)
