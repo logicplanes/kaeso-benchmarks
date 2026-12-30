@@ -1,0 +1,11 @@
+{
+  "concurrency": 4,
+  "count": 2000,
+  "elapsed_s": 11.196816938,
+  "errors": [],
+  "label": "bifrost-c4",
+  "latency_p50_ms": 22.360028,
+  "latency_p99_ms": 23.988163,
+  "rps": 178.62219334964357,
+  "url": "http://127.0.0.1:8103/anthropic/v1/messages"
+}

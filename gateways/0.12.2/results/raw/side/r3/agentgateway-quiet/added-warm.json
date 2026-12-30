@@ -1,0 +1,11 @@
+{
+  "concurrency": 16,
+  "count": 400,
+  "elapsed_s": 0.560463387,
+  "errors": [],
+  "label": "warm",
+  "latency_p50_ms": 21.965446,
+  "latency_p99_ms": 31.474434000000002,
+  "rps": 713.6951481185693,
+  "url": "http://127.0.0.1:8104/v1/messages"
+}

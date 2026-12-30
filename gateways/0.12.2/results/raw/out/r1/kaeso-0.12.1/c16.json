@@ -1,0 +1,11 @@
+{
+  "concurrency": 16,
+  "count": 4000,
+  "elapsed_s": 5.502794639,
+  "errors": [],
+  "label": "kaeso-0.12.1-c16",
+  "latency_p50_ms": 21.945930999999998,
+  "latency_p99_ms": 23.404438,
+  "rps": 726.9033759048117,
+  "url": "http://127.0.0.1:8080/v1/messages"
+}

@@ -17,6 +17,10 @@ Tests of their own over 20 paired rounds, with other load on other machines. Com
 - [0.11.1 against 0.10.7 and 0.8.0](paired/0.11.1/README.md)
 - [0.10.7 against 0.10.6 and 0.8.0](paired/0.10.7/README.md)
 
+Kaeso beside other gateways on BerriAI's [ai-gateway-bench](https://github.com/BerriAI/ai-gateway-bench), all in the same rounds on one machine. These numbers compare with none in the table either:
+
+- [0.12.2 beside LiteLLM, Agentgateway, GoModel, Bifrost and Portkey](gateways/0.12.2/README.md)
+
 | Version | Against | Requests/s | Overhead p50 | CPU per request | Agent turn overhead p50 | Regressions | Details |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.12.2 | 0.12.1 | 5,719 (+2.5 %) | 74 µs (±0.0 %) | 416 µs (−1.7 %) | 634 µs (−0.5 %) | 0, 1 not judged | [benchmark.md](0.12.2/benchmark.md) |
