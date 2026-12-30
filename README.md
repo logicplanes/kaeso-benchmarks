@@ -14,6 +14,7 @@ From 0.6.0 to 0.10.2, Kaeso let apps that stopped reading a stream hold the memo
 
 Tests of their own over 20 paired rounds, with other load on other machines. Compare their numbers with none in this table, nor with each other's:
 
+- [0.12.2 against 0.10.7 and 0.8.0](paired/0.12.2/README.md)
 - [0.11.1 against 0.10.7 and 0.8.0](paired/0.11.1/README.md)
 - [0.10.7 against 0.10.6 and 0.8.0](paired/0.10.7/README.md)
 
