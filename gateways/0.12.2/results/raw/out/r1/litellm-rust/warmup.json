@@ -1,0 +1,11 @@
+{
+  "concurrency": 4,
+  "count": 400,
+  "elapsed_s": 2.6130712369999998,
+  "errors": [],
+  "label": "litellm-rust-warmup",
+  "latency_p50_ms": 25.780328,
+  "latency_p99_ms": 30.674356,
+  "rps": 153.07657684037338,
+  "url": "http://127.0.0.1:8101/v1/messages"
+}

@@ -1,0 +1,11 @@
+{
+  "concurrency": 1,
+  "count": 1000,
+  "elapsed_s": 41.974691797,
+  "errors": [],
+  "label": "litellm-python-c1",
+  "latency_p50_ms": 41.810261000000004,
+  "latency_p99_ms": 45.750021000000004,
+  "rps": 23.823879513785297,
+  "url": "http://127.0.0.1:8102/v1/messages"
+}

@@ -1,0 +1,11 @@
+{
+  "concurrency": 1,
+  "count": 1000,
+  "elapsed_s": 21.868974754,
+  "errors": [],
+  "label": "agentgateway-c1",
+  "latency_p50_ms": 21.869454,
+  "latency_p99_ms": 22.294895,
+  "rps": 45.72688071794918,
+  "url": "http://127.0.0.1:8104/v1/messages"
+}

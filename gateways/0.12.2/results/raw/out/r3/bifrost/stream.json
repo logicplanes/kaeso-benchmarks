@@ -1,0 +1,20 @@
+{
+  "chunk_fidelity": 1.0,
+  "concurrency": 16,
+  "count": 200,
+  "endpoint": "http://127.0.0.1:8103/anthropic/v1/messages",
+  "errors": [],
+  "inter_chunk_ms": {
+    "p50": 5.865,
+    "p99": 8.678
+  },
+  "label": "bifrost-stream",
+  "latency_p50_ms": 271.52,
+  "latency_p99_ms": 659.583,
+  "peak_rss_mb": null,
+  "streaming": true,
+  "ttft_ms": {
+    "p50": 44.303,
+    "p99": 148.008
+  }
+}

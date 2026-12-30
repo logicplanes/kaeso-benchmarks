@@ -1,0 +1,11 @@
+{
+  "concurrency": 64,
+  "count": 40000,
+  "elapsed_s": 8.270738273,
+  "errors": [],
+  "label": "gomodel-cap",
+  "latency_p50_ms": 12.510217,
+  "latency_p99_ms": 31.77009,
+  "rps": 4836.327626347559,
+  "url": "http://127.0.0.1:8105/v1/messages"
+}

@@ -1,0 +1,11 @@
+{
+  "concurrency": 64,
+  "count": 40000,
+  "elapsed_s": 18.250370234000002,
+  "errors": [],
+  "label": "capacity",
+  "latency_p50_ms": 25.80652,
+  "latency_p99_ms": 66.218709,
+  "rps": 2191.7363586126576,
+  "url": "http://127.0.0.1:8103/anthropic/v1/messages"
+}
