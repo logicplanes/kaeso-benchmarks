@@ -1,0 +1,20 @@
+{
+  "chunk_fidelity": 1.0,
+  "concurrency": 16,
+  "count": 200,
+  "endpoint": "http://127.0.0.1:8102/v1/messages",
+  "errors": [],
+  "inter_chunk_ms": {
+    "p50": 4.016,
+    "p99": 39.218
+  },
+  "label": "litellm-python-stream",
+  "latency_p50_ms": 462.518,
+  "latency_p99_ms": 1090.732,
+  "peak_rss_mb": null,
+  "streaming": true,
+  "ttft_ms": {
+    "p50": 114.675,
+    "p99": 223.099
+  }
+}

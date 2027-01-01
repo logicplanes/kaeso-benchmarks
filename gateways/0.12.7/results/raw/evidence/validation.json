@@ -1,0 +1,16 @@
+{
+  "configurations": 14,
+  "rounds": 3,
+  "counts": {
+    "request_errors": 0,
+    "requests": 6381600,
+    "resource_samples": 15274,
+    "stream_errors": 0,
+    "streams": 16800,
+    "session_errors": 0,
+    "invalid_tool_turns": 0,
+    "tool_turns": 5544,
+    "sessions": 336
+  },
+  "failures": []
+}

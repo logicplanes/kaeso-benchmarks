@@ -1,0 +1,11 @@
+{
+  "concurrency": 16,
+  "count": 4000,
+  "elapsed_s": 5.452493382,
+  "errors": [],
+  "label": "direct-c16",
+  "latency_p50_ms": 21.676914,
+  "latency_p99_ms": 22.961574,
+  "rps": 733.6093269191243,
+  "url": "http://127.0.0.1:9000/v1/messages"
+}

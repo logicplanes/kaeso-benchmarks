@@ -1,0 +1,20 @@
+{
+  "chunk_fidelity": 1.0,
+  "concurrency": 16,
+  "count": 200,
+  "endpoint": "http://127.0.0.1:9000/v1/messages",
+  "errors": [],
+  "inter_chunk_ms": {
+    "p50": 5.893,
+    "p99": 8.513
+  },
+  "label": "direct-stream",
+  "latency_p50_ms": 269.207,
+  "latency_p99_ms": 649.031,
+  "peak_rss_mb": null,
+  "streaming": true,
+  "ttft_ms": {
+    "p50": 41.808,
+    "p99": 45.559
+  }
+}

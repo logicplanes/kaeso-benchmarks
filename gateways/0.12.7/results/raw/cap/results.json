@@ -1,0 +1,1628 @@
+{
+ "r1:bifrost": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 17.323347001,
+   "label": "bifrost-cap",
+   "latency_p50_ms": 24.528554,
+   "latency_p99_ms": 58.245486,
+   "rps": 2309.022615415542,
+   "url": "http://127.0.0.1:8103/anthropic/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.19242424242427,
+    "peak_rss_mb": 627.748864,
+    "samples": 66
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.401663814,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.276023,
+   "latency_p99_ms": 7.730804,
+   "rps": 24982.680610934167,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:agentgateway": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.542480616,
+   "label": "agentgateway-cap",
+   "latency_p50_ms": 7.219161,
+   "latency_p99_ms": 10.322855,
+   "rps": 8805.761296835879,
+   "url": "http://127.0.0.1:8104/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.74705882352941,
+    "peak_rss_mb": 59.12576,
+    "samples": 17
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.538182364,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.388255,
+   "latency_p99_ms": 6.9429929999999995,
+   "rps": 23638.96339798223,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-logs-0.12.2": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 6.328071274,
+   "label": "kaeso-logs-0.12.2-cap",
+   "latency_p50_ms": 9.811188999999999,
+   "latency_p99_ms": 17.97125,
+   "rps": 6321.041320180301,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 196.0173913043478,
+    "peak_rss_mb": 137.867264,
+    "samples": 23
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 0.31363636363636366,
+     "peak_rss_mb": 244.150272,
+     "samples": 22
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.16521739130434782,
+     "peak_rss_mb": 10.641408,
+     "samples": 23
+    },
+    "kch": {
+     "avg_cpu_percent": 48.06521739130435,
+     "peak_rss_mb": 993.619968,
+     "samples": 23
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.440156388,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3583089999999998,
+   "latency_p99_ms": 6.128035000000001,
+   "rps": 24588.587967174175,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:portkey": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 15000,
+   "elapsed_s": 22.54176141,
+   "label": "portkey-cap",
+   "latency_p50_ms": 93.17713599999999,
+   "latency_p99_ms": 148.963256,
+   "rps": 665.4315839464828,
+   "url": "http://127.0.0.1:8787/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 114.05227272727274,
+    "peak_rss_mb": 287.838208,
+    "samples": 88
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.514402637,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.374807,
+   "latency_p99_ms": 6.588964,
+   "rps": 23862.526676152225,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-0.12.2": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 5.025662395,
+   "label": "kaeso-0.12.2-cap",
+   "latency_p50_ms": 7.746905999999999,
+   "latency_p99_ms": 15.839982,
+   "rps": 7959.149830636405,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 196.1263157894737,
+    "peak_rss_mb": 151.646208,
+    "samples": 19
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 11.366666666666667,
+     "peak_rss_mb": 311.496704,
+     "samples": 18
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.19999999999999998,
+     "peak_rss_mb": 10.563584,
+     "samples": 19
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.431759871,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.267946,
+   "latency_p99_ms": 6.850505,
+   "rps": 24673.488824094507,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-0.10.5": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 7.236505242,
+   "label": "kaeso-0.10.5-cap",
+   "latency_p50_ms": 11.407611,
+   "latency_p99_ms": 18.245005000000003,
+   "rps": 5527.530024830735,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.74074074074073,
+    "peak_rss_mb": 119.635968,
+    "samples": 27
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 1.1037037037037036,
+     "peak_rss_mb": 551.05536,
+     "samples": 27
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.13333333333333333,
+     "peak_rss_mb": 10.534912,
+     "samples": 27
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.368453931,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.279209,
+   "latency_p99_ms": 6.817905,
+   "rps": 25332.981661444865,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-logs-0.8.0": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 8.628327461,
+   "label": "kaeso-logs-0.8.0-cap",
+   "latency_p50_ms": 13.405433,
+   "latency_p99_ms": 24.080458999999998,
+   "rps": 4635.892666429249,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.24375,
+    "peak_rss_mb": 144.633856,
+    "samples": 32
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 2.9322580645161294,
+     "peak_rss_mb": 569.921536,
+     "samples": 31
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.35806451612903223,
+     "peak_rss_mb": 10.416128,
+     "samples": 31
+    },
+    "kch": {
+     "avg_cpu_percent": 32.377419354838715,
+     "peak_rss_mb": 913.534976,
+     "samples": 31
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.345514503,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.300804,
+   "latency_p99_ms": 5.165692,
+   "rps": 25580.741420808856,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:gomodel": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 8.589570781,
+   "label": "gomodel-cap",
+   "latency_p50_ms": 12.874579,
+   "latency_p99_ms": 34.175299,
+   "rps": 4656.810103769025,
+   "url": "http://127.0.0.1:8105/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 190.609375,
+    "peak_rss_mb": 61.530112,
+    "samples": 32
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.4183086,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.32547,
+   "latency_p99_ms": 5.864828,
+   "rps": 24810.729284095505,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-0.8.0": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 7.088849642,
+   "label": "kaeso-0.8.0-cap",
+   "latency_p50_ms": 11.196668,
+   "latency_p99_ms": 17.756294,
+   "rps": 5642.66446885939,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.6346153846154,
+    "peak_rss_mb": 104.267776,
+    "samples": 26
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 0.29230769230769227,
+     "peak_rss_mb": 516.780032,
+     "samples": 26
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.14615384615384613,
+     "peak_rss_mb": 10.481664,
+     "samples": 26
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.40222083,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.28734,
+   "latency_p99_ms": 6.248842,
+   "rps": 24976.88774099923,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-logs-0.12.7": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 6.364463515,
+   "label": "kaeso-logs-0.12.7-cap",
+   "latency_p50_ms": 9.667413999999999,
+   "latency_p99_ms": 19.620769,
+   "rps": 6284.897368918298,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 191.25652173913042,
+    "peak_rss_mb": 165.523456,
+    "samples": 23
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 9.504545454545454,
+     "peak_rss_mb": 330.79296,
+     "samples": 22
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.16086956521739132,
+     "peak_rss_mb": 10.665984,
+     "samples": 23
+    },
+    "kch": {
+     "avg_cpu_percent": 47.42727272727273,
+     "peak_rss_mb": 898.060288,
+     "samples": 22
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.419176184,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.28651,
+   "latency_p99_ms": 7.052664999999999,
+   "rps": 24801.831465119947,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-logs-0.10.5": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 9.008333621,
+   "label": "kaeso-logs-0.10.5-cap",
+   "latency_p50_ms": 14.067879999999999,
+   "latency_p99_ms": 24.473328,
+   "rps": 4440.332883181969,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.1030303030303,
+    "peak_rss_mb": 180.34688,
+    "samples": 33
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 1.14375,
+     "peak_rss_mb": 539.242496,
+     "samples": 32
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.2303030303030303,
+     "peak_rss_mb": 10.674176,
+     "samples": 33
+    },
+    "kch": {
+     "avg_cpu_percent": 40.96969696969697,
+     "peak_rss_mb": 921.317376,
+     "samples": 33
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.396826903,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3152179999999998,
+   "latency_p99_ms": 6.465411,
+   "rps": 25033.096851883925,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:litellm-rust": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 59.249070379,
+   "label": "litellm-rust-cap",
+   "latency_p50_ms": 93.486738,
+   "latency_p99_ms": 166.39273,
+   "rps": 675.116077672291,
+   "url": "http://127.0.0.1:8101/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.9004347826087,
+    "peak_rss_mb": 128.868352,
+    "samples": 230
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.418869131,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.291632,
+   "latency_p99_ms": 7.068803,
+   "rps": 24804.979827575466,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:kaeso-0.12.7": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.947556594,
+   "label": "kaeso-0.12.7-cap",
+   "latency_p50_ms": 7.587835999999999,
+   "latency_p99_ms": 13.118096,
+   "rps": 8084.798877997433,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.15555555555557,
+    "peak_rss_mb": 133.69344,
+    "samples": 18
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 4.316666666666666,
+     "peak_rss_mb": 252.45696,
+     "samples": 18
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.4166666666666667,
+     "peak_rss_mb": 10.477568,
+     "samples": 18
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.338266279,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.24895,
+   "latency_p99_ms": 6.722698,
+   "rps": 25660.03732716876,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r1:litellm-python": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 3000,
+   "elapsed_s": 35.476957403,
+   "label": "litellm-python-cap",
+   "latency_p50_ms": 769.889049,
+   "latency_p99_ms": 898.6786519999999,
+   "rps": 84.5619303234362,
+   "url": "http://127.0.0.1:8102/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.87591240875912,
+    "peak_rss_mb": 2985.394176,
+    "samples": 137
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.371045854,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.2885549999999997,
+   "latency_p99_ms": 6.55957,
+   "rps": 25305.288760560594,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-0.10.5": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 7.221139004,
+   "label": "kaeso-0.10.5-cap",
+   "latency_p50_ms": 11.399589,
+   "latency_p99_ms": 18.210394,
+   "rps": 5539.292344025344,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.3807692307692,
+    "peak_rss_mb": 116.293632,
+    "samples": 26
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 0.4153846153846154,
+     "peak_rss_mb": 528.470016,
+     "samples": 26
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.29230769230769227,
+     "peak_rss_mb": 10.412032,
+     "samples": 26
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.450690311,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3211389999999996,
+   "latency_p99_ms": 6.227887,
+   "rps": 24482.89762712495,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-0.8.0": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 7.460074654,
+   "label": "kaeso-0.8.0-cap",
+   "latency_p50_ms": 11.603572,
+   "latency_p99_ms": 19.84855,
+   "rps": 5361.876637327281,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.59285714285716,
+    "peak_rss_mb": 129.605632,
+    "samples": 28
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 5.977777777777778,
+     "peak_rss_mb": 598.192128,
+     "samples": 27
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.4035714285714286,
+     "peak_rss_mb": 10.518528,
+     "samples": 28
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.403000412,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.321929,
+   "latency_p99_ms": 6.629374,
+   "rps": 24968.784732775985,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:gomodel": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 8.542037597,
+   "label": "gomodel-cap",
+   "latency_p50_ms": 12.797133,
+   "latency_p99_ms": 33.259389999999996,
+   "rps": 4682.723477364249,
+   "url": "http://127.0.0.1:8105/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 191.571875,
+    "peak_rss_mb": 61.60384,
+    "samples": 32
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.370192773,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.29954,
+   "latency_p99_ms": 6.283121,
+   "rps": 25314.396653086074,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-logs-0.12.2": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 6.065077721,
+   "label": "kaeso-logs-0.12.2-cap",
+   "latency_p50_ms": 9.411564,
+   "latency_p99_ms": 16.361422,
+   "rps": 6595.133952117742,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 197.26363636363638,
+    "peak_rss_mb": 261.910528,
+    "samples": 22
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 0.16666666666666666,
+     "peak_rss_mb": 258.904064,
+     "samples": 21
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.17272727272727273,
+     "peak_rss_mb": 10.604544,
+     "samples": 22
+    },
+    "kch": {
+     "avg_cpu_percent": 34.05909090909091,
+     "peak_rss_mb": 726.536192,
+     "samples": 22
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.424199512,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.286327,
+   "latency_p99_ms": 6.648873,
+   "rps": 24750.438114930203,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-logs-0.8.0": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 8.861975174,
+   "label": "kaeso-logs-0.8.0-cap",
+   "latency_p50_ms": 13.720658,
+   "latency_p99_ms": 26.810036999999998,
+   "rps": 4513.666447335051,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 197.20606060606062,
+    "peak_rss_mb": 169.365504,
+    "samples": 33
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 8.274193548387096,
+     "peak_rss_mb": 611.4304,
+     "samples": 31
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.35,
+     "peak_rss_mb": 10.653696,
+     "samples": 32
+    },
+    "kch": {
+     "avg_cpu_percent": 30.921875,
+     "peak_rss_mb": 918.298624,
+     "samples": 32
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.393364395,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3286700000000002,
+   "latency_p99_ms": 5.627092,
+   "rps": 25069.31252313545,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-logs-0.12.7": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 5.888516124,
+   "label": "kaeso-logs-0.12.7-cap",
+   "latency_p50_ms": 9.085669,
+   "latency_p99_ms": 16.225786,
+   "rps": 6792.882817620353,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.21428571428572,
+    "peak_rss_mb": 262.701056,
+    "samples": 21
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 2.742857142857143,
+     "peak_rss_mb": 248.623104,
+     "samples": 21
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.34285714285714286,
+     "peak_rss_mb": 10.592256,
+     "samples": 21
+    },
+    "kch": {
+     "avg_cpu_percent": 32.61904761904762,
+     "peak_rss_mb": 724.738048,
+     "samples": 21
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.419716797,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.293745,
+   "latency_p99_ms": 7.143717,
+   "rps": 24796.29024123355,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-0.12.7": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.655354129,
+   "label": "kaeso-0.12.7-cap",
+   "latency_p50_ms": 7.289873,
+   "latency_p99_ms": 11.862378,
+   "rps": 8592.25719281473,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.85882352941175,
+    "peak_rss_mb": 100.503552,
+    "samples": 17
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 0.0,
+     "peak_rss_mb": 222.334976,
+     "samples": 17
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.0,
+     "peak_rss_mb": 10.682368,
+     "samples": 17
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.470501492,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3102370000000003,
+   "latency_p99_ms": 9.126207,
+   "rps": 24286.566996333553,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:agentgateway": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.500650349,
+   "label": "agentgateway-cap",
+   "latency_p50_ms": 7.203078,
+   "latency_p99_ms": 10.429867,
+   "rps": 8887.604434520803,
+   "url": "http://127.0.0.1:8104/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.4,
+    "peak_rss_mb": 58.392576,
+    "samples": 17
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.381065138,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3175,
+   "latency_p99_ms": 6.359094,
+   "rps": 25198.80663592329,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:litellm-rust": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 57.866001506,
+   "label": "litellm-rust-cap",
+   "latency_p50_ms": 91.220452,
+   "latency_p99_ms": 161.724905,
+   "rps": 691.2521853761139,
+   "url": "http://127.0.0.1:8101/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.99955357142858,
+    "peak_rss_mb": 128.96256,
+    "samples": 224
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.356254533,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.299026,
+   "latency_p99_ms": 6.085569,
+   "rps": 25464.14199301617,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:portkey": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 15000,
+   "elapsed_s": 23.211538843,
+   "label": "portkey-cap",
+   "latency_p50_ms": 99.634552,
+   "latency_p99_ms": 145.40347300000002,
+   "rps": 646.2303124949259,
+   "url": "http://127.0.0.1:8787/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 112.88666666666666,
+    "peak_rss_mb": 289.521664,
+    "samples": 90
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.380152565,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.295826,
+   "latency_p99_ms": 6.453367,
+   "rps": 25208.468096665896,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-logs-0.10.5": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 9.265066404,
+   "label": "kaeso-logs-0.10.5-cap",
+   "latency_p50_ms": 14.380969,
+   "latency_p99_ms": 25.480006,
+   "rps": 4317.292316731894,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 197.9939393939394,
+    "peak_rss_mb": 176.902144,
+    "samples": 33
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 6.351515151515152,
+     "peak_rss_mb": 602.13248,
+     "samples": 33
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.22058823529411764,
+     "peak_rss_mb": 10.592256,
+     "samples": 34
+    },
+    "kch": {
+     "avg_cpu_percent": 38.42727272727272,
+     "peak_rss_mb": 945.913856,
+     "samples": 33
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.396666237,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.31656,
+   "latency_p99_ms": 6.490874,
+   "rps": 25034.775002757302,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:litellm-python": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 3000,
+   "elapsed_s": 34.587452827999996,
+   "label": "litellm-python-cap",
+   "latency_p50_ms": 738.702814,
+   "latency_p99_ms": 969.163133,
+   "rps": 86.73665606191659,
+   "url": "http://127.0.0.1:8102/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.75223880597014,
+    "peak_rss_mb": 2982.047744,
+    "samples": 134
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.4028140159999998,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.311259,
+   "latency_p99_ms": 6.630924,
+   "rps": 24970.721662379387,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:bifrost": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 17.591767527000002,
+   "label": "bifrost-cap",
+   "latency_p50_ms": 25.012075000000003,
+   "latency_p99_ms": 61.325944,
+   "rps": 2273.790847827408,
+   "url": "http://127.0.0.1:8103/anthropic/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.83731343283583,
+    "peak_rss_mb": 616.005632,
+    "samples": 67
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.5310037420000002,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.440365,
+   "latency_p99_ms": 6.769583,
+   "rps": 23706.009992931886,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r2:kaeso-0.12.2": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.97865198,
+   "label": "kaeso-0.12.2-cap",
+   "latency_p50_ms": 7.723242,
+   "latency_p99_ms": 12.860945000000001,
+   "rps": 8034.303293479051,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 197.29473684210527,
+    "peak_rss_mb": 120.848384,
+    "samples": 19
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 2.711111111111111,
+     "peak_rss_mb": 261.193728,
+     "samples": 18
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.2111111111111111,
+     "peak_rss_mb": 10.584064,
+     "samples": 18
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.508083598,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.3163839999999998,
+   "latency_p99_ms": 9.042638,
+   "rps": 23922.647573567843,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:litellm-rust": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 59.32011294,
+   "label": "litellm-rust-cap",
+   "latency_p50_ms": 93.56039700000001,
+   "latency_p99_ms": 165.298513,
+   "rps": 674.3075496241629,
+   "url": "http://127.0.0.1:8101/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.14217391304348,
+    "peak_rss_mb": 128.995328,
+    "samples": 230
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.374529234,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.302662,
+   "latency_p99_ms": 6.7476899999999995,
+   "rps": 25268.16648154183,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-logs-0.10.5": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 9.01435152,
+   "label": "kaeso-logs-0.10.5-cap",
+   "latency_p50_ms": 14.072928000000001,
+   "latency_p99_ms": 25.809155,
+   "rps": 4437.368557377936,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.0,
+    "peak_rss_mb": 264.859648,
+    "samples": 33
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 1.315625,
+     "peak_rss_mb": 564.158464,
+     "samples": 32
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.22727272727272727,
+     "peak_rss_mb": 10.612736,
+     "samples": 33
+    },
+    "kch": {
+     "avg_cpu_percent": 29.736363636363635,
+     "peak_rss_mb": 787.382272,
+     "samples": 33
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.361330498,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.2399519999999997,
+   "latency_p99_ms": 6.376762,
+   "rps": 25409.403745396423,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-logs-0.8.0": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 8.905060292,
+   "label": "kaeso-logs-0.8.0-cap",
+   "latency_p50_ms": 13.842080999999999,
+   "latency_p99_ms": 26.144414,
+   "rps": 4491.828094183104,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 196.5090909090909,
+    "peak_rss_mb": 239.030272,
+    "samples": 33
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 7.121875,
+     "peak_rss_mb": 622.288896,
+     "samples": 32
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.22424242424242424,
+     "peak_rss_mb": 10.522624,
+     "samples": 33
+    },
+    "kch": {
+     "avg_cpu_percent": 35.43939393939394,
+     "peak_rss_mb": 920.379392,
+     "samples": 33
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.449868741,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.315003,
+   "latency_p99_ms": 7.302223,
+   "rps": 24491.108031979253,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:gomodel": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 8.561856126,
+   "label": "gomodel-cap",
+   "latency_p50_ms": 12.864097,
+   "latency_p99_ms": 33.123310000000004,
+   "rps": 4671.8841582178675,
+   "url": "http://127.0.0.1:8105/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 189.98125,
+    "peak_rss_mb": 62.144512,
+    "samples": 32
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.539166187,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.45796,
+   "latency_p99_ms": 5.878871,
+   "rps": 23629.80426692331,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-0.8.0": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 7.392526134,
+   "label": "kaeso-0.8.0-cap",
+   "latency_p50_ms": 11.528442,
+   "latency_p99_ms": 21.032822,
+   "rps": 5410.87028641406,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.2185185185185,
+    "peak_rss_mb": 139.943936,
+    "samples": 27
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 8.974074074074075,
+     "peak_rss_mb": 603.455488,
+     "samples": 27
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.27037037037037037,
+     "peak_rss_mb": 10.661888,
+     "samples": 27
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.471212719,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.342593,
+   "latency_p99_ms": 6.514288,
+   "rps": 24279.57720462024,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-0.12.2": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.942627692,
+   "label": "kaeso-0.12.2-cap",
+   "latency_p50_ms": 7.696429,
+   "latency_p99_ms": 12.319319,
+   "rps": 8092.861225364574,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.13888888888889,
+    "peak_rss_mb": 105.750528,
+    "samples": 18
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 0.3888888888888889,
+     "peak_rss_mb": 219.29984,
+     "samples": 18
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.40555555555555556,
+     "peak_rss_mb": 10.633216,
+     "samples": 18
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.351554903,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.278309,
+   "latency_p99_ms": 5.650223,
+   "rps": 25515.03259543501,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:bifrost": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 17.328564315,
+   "label": "bifrost-cap",
+   "latency_p50_ms": 24.487902,
+   "latency_p99_ms": 59.094509,
+   "rps": 2308.3274109081894,
+   "url": "http://127.0.0.1:8103/anthropic/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.11060606060605,
+    "peak_rss_mb": 599.834624,
+    "samples": 66
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.373692527,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.278095,
+   "latency_p99_ms": 6.7926280000000006,
+   "rps": 25277.073301414996,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-logs-0.12.2": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 6.012694312,
+   "label": "kaeso-logs-0.12.2-cap",
+   "latency_p50_ms": 9.306494,
+   "latency_p99_ms": 16.814849,
+   "rps": 6652.591654321907,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 196.72272727272727,
+    "peak_rss_mb": 275.357696,
+    "samples": 22
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 2.6954545454545453,
+     "peak_rss_mb": 283.738112,
+     "samples": 22
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.17272727272727273,
+     "peak_rss_mb": 10.715136,
+     "samples": 22
+    },
+    "kch": {
+     "avg_cpu_percent": 33.949999999999996,
+     "peak_rss_mb": 726.151168,
+     "samples": 22
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.381318686,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.301844,
+   "latency_p99_ms": 6.331631,
+   "rps": 25196.123623749198,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:litellm-python": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 3000,
+   "elapsed_s": 34.985081095,
+   "label": "litellm-python-cap",
+   "latency_p50_ms": 764.113619,
+   "latency_p99_ms": 955.0636219999999,
+   "rps": 85.75083738847627,
+   "url": "http://127.0.0.1:8102/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.76764705882354,
+    "peak_rss_mb": 2982.473728,
+    "samples": 136
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.374545831,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.264672,
+   "latency_p99_ms": 6.927109,
+   "rps": 25267.989868501303,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-0.10.5": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 7.643298337,
+   "label": "kaeso-0.10.5-cap",
+   "latency_p50_ms": 11.792598,
+   "latency_p99_ms": 23.218645,
+   "rps": 5233.342758108279,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 199.51785714285714,
+    "peak_rss_mb": 187.482112,
+    "samples": 28
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 6.0,
+     "peak_rss_mb": 569.257984,
+     "samples": 28
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.2714285714285714,
+     "peak_rss_mb": 10.743808,
+     "samples": 28
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.387668964,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.283496,
+   "latency_p99_ms": 6.578703,
+   "rps": 25129.111658545644,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-0.12.7": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.7577890499999995,
+   "label": "kaeso-0.12.7-cap",
+   "latency_p50_ms": 7.384293,
+   "latency_p99_ms": 11.901846,
+   "rps": 8407.266396142553,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.41176470588235,
+    "peak_rss_mb": 99.684352,
+    "samples": 17
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 1.1058823529411765,
+     "peak_rss_mb": 248.324096,
+     "samples": 17
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.19999999999999998,
+     "peak_rss_mb": 10.604544,
+     "samples": 17
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.395060207,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.292466,
+   "latency_p99_ms": 7.30656,
+   "rps": 25051.562305047304,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:portkey": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 15000,
+   "elapsed_s": 21.83409876,
+   "label": "portkey-cap",
+   "latency_p50_ms": 89.209549,
+   "latency_p99_ms": 135.66675899999998,
+   "rps": 686.998816158144,
+   "url": "http://127.0.0.1:8787/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 113.42941176470588,
+    "peak_rss_mb": 287.39584,
+    "samples": 85
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.451500914,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.322473,
+   "latency_p99_ms": 6.805217,
+   "rps": 24474.80221498298,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:kaeso-logs-0.12.7": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 6.019104928,
+   "label": "kaeso-logs-0.12.7-cap",
+   "latency_p50_ms": 9.26928,
+   "latency_p99_ms": 16.816045000000003,
+   "rps": 6645.506346620711,
+   "url": "http://127.0.0.1:8080/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 195.13181818181818,
+    "peak_rss_mb": 135.954432,
+    "samples": 22
+   },
+   "deps": {
+    "kpg": {
+     "avg_cpu_percent": 2.972727272727273,
+     "peak_rss_mb": 251.465728,
+     "samples": 22
+    },
+    "kvk": {
+     "avg_cpu_percent": 0.33636363636363636,
+     "peak_rss_mb": 10.5472,
+     "samples": 22
+    },
+    "kch": {
+     "avg_cpu_percent": 48.53636363636363,
+     "peak_rss_mb": 914.49344,
+     "samples": 22
+    }
+   },
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.456858344,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.354028,
+   "latency_p99_ms": 6.370811,
+   "rps": 24421.43241450147,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ },
+ "r3:agentgateway": {
+  "gateway": {
+   "concurrency": 64,
+   "count": 40000,
+   "elapsed_s": 4.524497207,
+   "label": "agentgateway-cap",
+   "latency_p50_ms": 7.204884,
+   "latency_p99_ms": 10.381022,
+   "rps": 8840.761342081209,
+   "url": "http://127.0.0.1:8104/v1/messages",
+   "resources": {
+    "avg_cpu_percent": 198.75882352941176,
+    "peak_rss_mb": 57.667584,
+    "samples": 17
+   },
+   "deps": {},
+   "error_count": 0
+  },
+  "direct": {
+   "concurrency": 64,
+   "count": 60000,
+   "elapsed_s": 2.565984364,
+   "label": "direct-cap",
+   "latency_p50_ms": 2.477224,
+   "latency_p99_ms": 6.289231,
+   "rps": 23382.839288415864,
+   "url": "http://127.0.0.1:9000/v1/messages",
+   "deps": {},
+   "error_count": 0
+  }
+ }
+}
