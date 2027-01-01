@@ -1,0 +1,11 @@
+{
+  "concurrency": 64,
+  "count": 15000,
+  "elapsed_s": 23.211538843,
+  "errors": [],
+  "label": "portkey-cap",
+  "latency_p50_ms": 99.634552,
+  "latency_p99_ms": 145.40347300000002,
+  "rps": 646.2303124949259,
+  "url": "http://127.0.0.1:8787/v1/messages"
+}

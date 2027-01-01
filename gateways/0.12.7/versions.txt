@@ -1,0 +1,16 @@
+# Images as pinned on 2027-01-01: tag, then the digest the run used.
+ghcr.io/logicplanes/kaeso-gateway:0.12.7 ghcr.io/logicplanes/kaeso-gateway@sha256:ee630b59389b7bd38480e8a1eed5c9388001a86f9be6ee2aa3badaea329b2512
+ghcr.io/logicplanes/kaeso-gateway:0.12.2 ghcr.io/logicplanes/kaeso-gateway@sha256:54504ec67259df725f51440547fa09bab63948c8249f9ba7171cffb46c78c20f
+ghcr.io/logicplanes/kaeso-gateway:0.10.5 ghcr.io/logicplanes/kaeso-gateway@sha256:e6675a2bf4be4a590524be3c9efdaa4b19ec06ac0122dfe023c30e06fed8d3c6
+ghcr.io/logicplanes/kaeso-gateway:0.8.0 ghcr.io/logicplanes/kaeso-gateway@sha256:978b1dd6444585c09cee954cf700dd596bc0d11bf60a1d2a3407b993b5046709
+ghcr.io/berriai/litellm:v1.116.0 ghcr.io/berriai/litellm@sha256:3da50b8ad7c69c7188b1da1bde3c42f0b60d87abdf4d931a374e916dfc041c31
+maximhq/bifrost:v2.10.0 maximhq/bifrost@sha256:b10c0e416b5f893f12e9349bd6468cb9e98fd9c2ca24fdeaa1799c6c117b47fc
+enterpilot/gomodel:0.2.16 enterpilot/gomodel@sha256:d6c65aadf61ba2a9dda762d344d6e352341d7d98aa4f23ff497953247f1ad608
+ghcr.io/agentgateway/agentgateway:v1.9.0 ghcr.io/agentgateway/agentgateway@sha256:0901adf21d6f3826ecefb63724e1501704815eb7e60fd09e9382200624f10673
+portkeyai/gateway:1.15.2 portkeyai/gateway@sha256:97f094d9c8a764cbfaa2a7138c0017b247ca923bb06db1b4c13b7f8a33b5200d
+# BerriAI/ai-gateway-bench commit
+44365ca99307c2fde47c7ca0aa5e17c1665dcf38
+# Database images used by Kaeso.
+postgres:18.6-alpine postgres:18.6-alpine@sha256:9ba53c7d41ea093baf5c1ba635ba5434c4f979880527d49bb7d9237d3193085b
+valkey/valkey:9.1.3-alpine valkey/valkey:9.1.3-alpine@sha256:bf09d58e96d6b4524a15396b65b242bbe18beebbcc15a04d8ee75ddac62fae0b
+clickhouse/clickhouse-server:26.3.62.3-alpine clickhouse/clickhouse-server:26.3.62.3-alpine@sha256:1d45e52080e6ed136a6377863046a0e53d69fb0418d799f12e23184ed6460c55

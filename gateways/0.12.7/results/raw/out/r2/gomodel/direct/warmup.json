@@ -1,0 +1,11 @@
+{
+  "concurrency": 4,
+  "count": 400,
+  "elapsed_s": 2.156647757,
+  "errors": [],
+  "label": "direct-warmup",
+  "latency_p50_ms": 21.692506,
+  "latency_p99_ms": 22.203295,
+  "rps": 185.47303272019678,
+  "url": "http://127.0.0.1:9000/v1/messages"
+}
