@@ -24,6 +24,7 @@ Kaeso beside other gateways on BerriAI's [ai-gateway-bench](https://github.com/B
 
 | Version | Against | Requests/s | Overhead p50 | CPU per request | Agent turn overhead p50 | Regressions | Details |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.12.7 | 0.12.6 | 5,916 (+0.2 %) | 71 µs (+1.4 %) | 393 µs (+0.9 %) | 645 µs (+3.0 %) | 0, 1 not judged | [benchmark.md](0.12.7/benchmark.md) |
 | 0.12.6 | 0.12.5 | 5,683 (+2.7 %) | 72 µs (−1.4 %) | 396 µs (−3.4 %) | 648 µs (−2.0 %) | 0, 1 not judged | [benchmark.md](0.12.6/benchmark.md) |
 | 0.12.5 | 0.12.4 | 6,218 (−0.2 %) | 71 µs (+1.4 %) | 379 µs (+0.3 %) | 602 µs (+0.5 %) | 0, 1 not judged | [benchmark.md](0.12.5/benchmark.md) |
 | 0.12.4 | 0.12.3 | 5,261 (−1.4 %) | 77 µs (±0.0 %) | 432 µs (+0.5 %) | 740 µs (+2.1 %) | 0, 1 not judged | [benchmark.md](0.12.4/benchmark.md) |
